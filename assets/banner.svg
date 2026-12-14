@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6e7681;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="40%">
+      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:0.12" />
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:0.08" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0" />
+    </radialGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="url(#gridStroke)" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+    <linearGradient id="gridStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#30363d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#21262d;stop-opacity:1" />
+    </linearGradient>
+    <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="pillShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#58a6ff" flood-opacity="0.3"/>
+    </filter>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="3s" repeatCount="indefinite" id="floatAnim1"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,3; 0,0" dur="4s" repeatCount="indefinite" id="floatAnim2"/>
+    <animateTransform attributeName="transform" type="rotate" values="0; 360" dur="20s" repeatCount="indefinite" id="rotateAnim"/>
+    <animate attributeName="opacity" values="0.3; 0.6; 0.3" dur="4s" repeatCount="indefinite" id="pulseAnim1"/>
+    <animate attributeName="opacity" values="0.6; 0.3; 0.6" dur="5s" repeatCount="indefinite" id="pulseAnim2"/>
+    <animate attributeName="r" values="2; 4; 2" dur="2s" repeatCount="indefinite" id="particlePulse"/>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  <rect width="1200" height="280" fill="url(#gridPattern)"/>
+
+  <ellipse cx="240" cy="84" rx="200" ry="120" fill="url(#glow1)"/>
+  <ellipse cx="960" cy="196" rx="180" ry="100" fill="url(#glow2)"/>
+  <ellipse cx="600" cy="140" rx="250" ry="150" fill="url(#glow3)"/>
+
+  <g opacity="0.15" transform="translate(0, 0)">
+    <circle cx="100" cy="60" r="2" fill="#58a6ff">
+      <animate attributeName="cy" values="60; 55; 60" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="120" r="1.5" fill="#a371f7">
+      <animate attributeName="cy" values="120; 115; 120" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="40" r="1" fill="#f78166">
+      <animate attributeName="cy" values="40; 35; 40" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="180" r="2" fill="#58a6ff">
+      <animate attributeName="cy" values="180; 175; 180" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="30" r="1.5" fill="#a371f7">
+      <animate attributeName="cy" values="30; 25; 30" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="220" r="1" fill="#f78166">
+      <animate attributeName="cy" values="220; 215; 220" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="80" r="2" fill="#58a6ff">
+      <animate attributeName="cy" values="80; 75; 80" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="250" r="1.5" fill="#a371f7">
+      <animate attributeName="cy" values="250; 245; 250" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="50" r="1" fill="#f78166">
+      <animate attributeName="cy" values="50; 45; 50" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="160" r="2" fill="#58a6ff">
+      <animate attributeName="cy" values="160; 155; 160" dur="3.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="3.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="200" r="1.5" fill="#a371f7">
+      <animate attributeName="cy" values="200; 195; 200" dur="3.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.4; 0.15" dur="3.7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g filter="url(#pillShadow)">
+    <rect x="100" y="190" width="160" height="40" rx="20" fill="#1f6feb" opacity="0.25" stroke="#1f6feb" stroke-width="1.5">
+      <animate attributeName="opacity" values="0.25; 0.4; 0.25" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="280" y="190" width="180" height="40" rx="20" fill="#a371f7" opacity="0.2" stroke="#a371f7" stroke-width="1.5">
+      <animate attributeName="opacity" values="0.2; 0.35; 0.2" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="480" y="190" width="150" height="40" rx="20" fill="#f78166" opacity="0.2" stroke="#f78166" stroke-width="1.5">
+      <animate attributeName="opacity" values="0.2; 0.35; 0.2" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="650" y="190" width="170" height="40" rx="20" fill="#3fb950" opacity="0.2" stroke="#3fb950" stroke-width="1.5">
+      <animate attributeName="opacity" values="0.2; 0.35; 0.2" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="840" y="190" width="190" height="40" rx="20" fill="#d29922" opacity="0.2" stroke="#d29922" stroke-width="1.5">
+      <animate attributeName="opacity" values="0.2; 0.35; 0.2" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="600" y="105" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="42" font-weight="700" fill="url(#titleGradient)" filter="url(#textShadow)" letter-spacing="-0.5px">
+    Awesome Privileged &amp; Managed Access Control
+  </text>
+
+  <text x="600" y="150" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+    PAM • Just-in-Time Access • Infrastructure Access Platforms
+  </text>
+
+  <g transform="translate(600, 160)">
+    <rect x="-30" y="-8" width="60" height="16" rx="8" fill="#30363d" stroke="#30363d" stroke-width="1" opacity="0.5"/>
+    <circle cx="0" cy="0" r="6" fill="#3fb950" opacity="0.8">
+      <animate attributeName="r" values="6; 8; 6" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8; 1; 0.8" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">
+    <text x="230" y="255" opacity="0.8">🔐 Credential Vaulting</text>
+    <text x="380" y="255" opacity="0.8">⚡ Session Brokering</text>
+    <text x="530" y="255" opacity="0.8">🎫 Just-in-Time Access</text>
+    <text x="700" y="255" opacity="0.8">📊 Audit &amp; Compliance</text>
+    <text x="870" y="255" opacity="0.8">☁️ Cloud &amp; Self-Hosted</text>
+    <text x="1030" y="255" opacity="0.8">🔓 Open Source</text>
+  </g>
+
+  <path d="M 50 270 Q 600 200 1150 270" fill="none" stroke="url(#titleGradient)" stroke-width="2" opacity="0.3" stroke-dasharray="10,5">
+    <animate attributeName="stroke-dashoffset" values="0; 30" dur="3s" repeatCount="indefinite"/>
+  </path>
+</svg>
