@@ -62,9 +62,9 @@ Sorted by **company valuation/revenue (descending)**. Pricing reflects **startin
 
 ## 💻 Open-Source GitHub Projects
 
-Sorted by **GitHub stars (descending)**. Each badge links to the repo's stargazers page.
+Sorted by **GitHub_Stars (descending)**. Each badge links to the repo's stargazers page.
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[Infisical](https://github.com/Infisical/infisical)** | [![Infisical Stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&label=Stars&color=white)](https://github.com/Infisical/infisical/stargazers) **34,095** | MIT (core) | Open-source platform for secrets, certificates, access, and AI Agents. Adds **Privileged Access** with access requests, approval workflows, session recording. Pro: $20/user/mo (50 resources, 30-day retention). Best for: lightweight PAM + secrets management. |
 | **[JumpServer](https://github.com/jumpserver/jumpserver)** | [![JumpServer Stars](https://img.shields.io/github/stars/jumpserver/jumpserver?style=social&label=Stars&color=white)](https://github.com/jumpserver/jumpserver/stargazers) **32,134** | GPL-3.0 | Most complete fully open-source PAM platform (500K+ deployments). Covers **SSH, RDP, K8s, databases, websites, RemoteApp, VirtualApp** with credential vaulting, full session recording, audit. Docker deploy ~30 min. 100% self-hosted. Limitation: No endpoint privilege management. Best for: infrastructure PAM with full data sovereignty. |
